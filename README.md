@@ -9,7 +9,7 @@ The project uses the STL-10 dataset to evaluate pretrained ResNet50 encoders thr
 ## Methodology
 
 - Loading pretrained SimCLR ResNet50 weights and extracting image representations using the encoder.
-- Training a linear classification head on top of the extracted representations.
+- Training a classification head on top of the extracted representations.
 - Establishing a supervised baseline using a pretrained ResNet50 encoder.
 - Training and validation using the labeled STL-10 dataset.
 - Evaluating and comparing classification accuracy on the test set.
