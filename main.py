@@ -2,8 +2,7 @@
                                             # Abstract
 # --------------------------------------------------------------------------------------------- #
 
-# Fine-tuning pretrained SimCLR representations using Google's
-# pretrained ResNet50x1 weights.
+# Fine-tuning pretrained SimCLR representations using Google's pretrained ResNet50x1 weights.
 
 # Developed by Tomer Himi.
 # Copyright (c) 2021. All rights reserved.
