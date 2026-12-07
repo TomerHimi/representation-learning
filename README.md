@@ -2,23 +2,21 @@
 
 ## Overview
 
-A comparative implementation and evaluation of self-supervised SimCLR and supervised ImageNet-pretrained ResNet50 models for image classification on the STL-10 dataset, building upon existing research and pretrained implementations.
+A comparative implementation and evaluation of self-supervised SimCLR and supervised ImageNet-pretrained ResNet50 models for image classification on the STL-10 dataset.
 
 ## Methodology
 
-- Loading pretrained SimCLR ResNet50 and supervised ImageNet-pretrained ResNet50 encoders based on existing implementations.
+- Loading pretrained SimCLR ResNet50 and supervised ImageNet-pretrained ResNet50 encoders.
 - Replacing the original classification layers with fully connected heads for 10-class classification.
 - Fine-tuning both encoder-classifier models on labeled STL-10 training data using Adam and StepLR.
-- Splitting the training data into training and validation sets for model selection.
+- A separate validation split for model selection and restoration of the best-performing model weights.
 - Evaluating and comparing classification accuracy on the held-out test set.
 
 ## Usage
 
-Before running the script, download the pretrained SimCLR checkpoint according to the instructions in `checkpoints/instructions.md` and place it at `checkpoints/resnet50-1x.pth`.
-Run `main.py` from the repository's root directory: ```bash python main.py.
+## Usage
 
-The script automatically downloads the STL-10 dataset to the data directory and loads the pretrained SimCLR and supervised ImageNet-pretrained ResNet50 models.
-
-Both models are fine-tuned using the labeled STL-10 training data, with a separate validation split for model selection. By default, training runs for 20 epochs with a validation split of 0.2.
-
-After training, the script evaluates both models on the held-out STL-10 test set, prints their classification accuracy, and displays a bar chart comparing their performance.
+- Download the pretrained SimCLR checkpoint according to the instructions in [`checkpoints/instructions.md`](checkpoints/instructions.md) and place it at `checkpoints/resnet50-1x.pth`.
+- Run `main.py` from the repository's root directory: ```bash python main.py```.
+By default, training runs for 20 epochs with a validation split of 0.2.
+- The script reports the test accuracy of both models and displays a bar chart comparing their classification performance.
