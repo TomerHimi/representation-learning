@@ -20,5 +20,5 @@ A comparative implementation and evaluation of self-supervised SimCLR and superv
 
 ## References
 
-- [Google Research SimCLR](https://github.com/google-research/simclr).
-- [Torchvision ResNet50](https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html).
+- [Google Research SimCLR](https://github.com/google-research/simclr)
+- [Torchvision ResNet50](https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html)
