@@ -2,19 +2,12 @@
                                             # Abstract
 # --------------------------------------------------------------------------------------------- #
 
-'''
-simCLR linear evaluation using pre-trained weights by https://github.com/google-research/simclr
-- ResNet50x1 https://drive.google.com/file/d/13x2-QBIF1s6EkTWf1AjHEGUc4v047QVF/view?usp=sharing
-  Please download this file and extract its contents in the "checkpoints" folder.
+# Fine-tuning pretrained SimCLR representations using Google's
+# pretrained ResNet50x1 weights.
 
-Developed by Tomer Himi.
-Copyright (c) 2021. All rights reserved.
+# Developed by Tomer Himi.
+# Copyright (c) 2021. All rights reserved.
 
-File locations:
-    - ../data
-    - ../models
-    - ../checkpoints
-'''
 #%%
 # Imports
 # Utilities
