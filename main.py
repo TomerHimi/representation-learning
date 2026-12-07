@@ -7,8 +7,8 @@ simCLR linear evaluation using pre-trained weights by https://github.com/google-
 - ResNet50x1 https://drive.google.com/file/d/13x2-QBIF1s6EkTWf1AjHEGUc4v047QVF/view?usp=sharing
   Please download this file and extract its contents in the "checkpoints" folder.
 
-this file is added as a resource to my seminar presentation at Bar-Ilan University.
-Author : Tomer Himi
+Developed by Tomer Himi.
+Copyright (c) 2021. All rights reserved.
 
 File locations:
     - ../data
