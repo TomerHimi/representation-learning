@@ -15,9 +15,6 @@ A comparative implementation and evaluation of self-supervised SimCLR and superv
 ## Usage
 
 - Download the pretrained SimCLR checkpoint according to the instructions in [`checkpoints/instructions.md`](checkpoints/instructions.md) and place it at `checkpoints/resnet50-1x.pth`.
-- Run the main script:
-  ```bash
-  python main.py
-  ```
+- Run the main script: `python main.py`.
 By default, training runs for 20 epochs with a validation split of 0.2.
 - The script reports the test accuracy of both models and displays a bar chart comparing their classification performance.
