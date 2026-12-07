@@ -7,6 +7,9 @@
 # Developed by Tomer Himi.
 # Copyright (c) 2021. All rights reserved.
 
+#%%
+# Imports
+# Utilities
 import numpy as np;
 import sys;
 import os;
