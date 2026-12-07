@@ -1,1 +1,3 @@
 checkpoints/resnet50-1x.pth
+__pycache__/
+*.py[cod]
